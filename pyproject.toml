@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sepion-alameda-plant"
+version = "0.1.0"
+description = "Research project scaffolding for Sepion Alameda Plant"
+readme = "README.md"
+authors = [{ name = "Unknown" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://example.com/sepion-alameda-plant"
